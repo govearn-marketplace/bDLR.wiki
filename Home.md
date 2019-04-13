@@ -1,3 +1,5 @@
 Welcome to the bDLR wiki!
 
 We are building a global marketplace fintech based blockchain network with user friendly mobile interface and exchange, for citizens and governments to collaborate on implementing public projects and bridging public budget gaps, and accordingly ensure faster delivery of better public services quality and more jobs creating opportunities. We launched two essential parts of the platform in beta, being the crypto monitor and crypto exchange in partnership with well established global platforms, and we launched our bDollar utility token (bDLR) for business model early adopters status acquisition. We are backed by the first in the world public benefit corporation to be established to foster public private partnership and transform this activity into economic backed transactional "stable coin" at the time of blockchain platform launch.
+
+All blockchain developers suggestions are welcome!
